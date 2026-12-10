@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "futbol_app",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": ["--dart-define=API_KEY=75402752d3664a78ae60bb91e37b51d9"]
+    }
+  ]
+}
